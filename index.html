@@ -1,34 +1,35 @@
+---
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Your Name</title>
-  <meta name="description" content="A short description of your site goes here.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <title>Kiubon Kokko</title>
+  <meta name="description" content="Blog posts by Kiubon Kokko">
+  <link rel="stylesheet" href="/style.css?v=plain2">
 </head>
-<body>
+<body class="plain">
   <header class="site-header">
     <div class="inner">
-      <a class="site-name" href="index.html">Your Name</a>
+      <a class="site-name" href="/">Kiubon Kokko</a>
       <nav aria-label="Main">
         <ul>
-          <li><a href="index.html" aria-current="page">Home</a></li>
-          <li><a href="about.html">About</a></li>
-          <li><a href="work.html">Work</a></li>
-          <li><a href="blog.html">Blog</a></li>
+          <li><a href="/">Home</a></li>
+          <li><a href="/blog/">Blog</a></li>
         </ul>
       </nav>
     </div>
   </header>
   <main>
-    <h1>Hi, I’m Your Name.</h1>
-    <p class="lead">I’m [what you do]. This site is where I share my work and what I’m thinking about.</p>
-    <a class="button" href="work.html">See my work</a>
+    <h1>Kiubon Kokko</h1>
+    <p>Welcome to my website. I write on my <a href="/blog/">blog</a>.</p>
+    <h2>Latest posts</h2>
+    {% for post in site.posts limit: 10 %}
+    <p>{% if post.display_date %}{{ post.display_date }}{% else %}{{ post.date | date: "%B %-d, %Y" }}{% endif %} — <a href="{{ post.url }}">{{ post.title }}</a></p>
+    {% endfor %}
+    <p><a href="/blog/">All posts</a></p>
   </main>
-  <footer>&copy; 2026 Your Name</footer>
+  <footer>&copy; {{ site.time | date: "%Y" }} Kiubon Kokko</footer>
 </body>
 </html>
