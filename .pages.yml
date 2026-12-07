@@ -1,0 +1,46 @@
+media:
+  input: assets/images
+  output: /assets/images
+content:
+  - name: posts
+    label: Posts
+    type: collection
+    path: _posts
+    format: yaml-frontmatter
+    filename: "{year}-{month}-{day}-{fields.title}.md"
+    large: true
+    view:
+      fields: [title, date]
+      default:
+        sort: date
+        order: desc
+    fields:
+      - name: layout
+        label: Layout
+        type: string
+        default: post
+        hidden: true
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: date
+        label: Date
+        type: date
+        required: true
+      - name: display_date
+        label: Display date (optional, e.g. December 7, 2026)
+        type: string
+        required: false
+      - name: author
+        label: Author
+        type: string
+        default: Kiubon Kokko
+        hidden: true
+      - name: draft
+        label: Draft
+        type: boolean
+        default: false
+      - name: body
+        label: Post
+        type: rich-text
