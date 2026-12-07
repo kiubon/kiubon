@@ -1,35 +1,16 @@
----
----
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Kiubon Kokko</title>
-  <meta name="description" content="Blog posts by Kiubon Kokko">
+  <meta name="description" content="Kiubon Kokko">
   <link rel="stylesheet" href="/style.css?v=plain2">
 </head>
 <body class="plain">
-  <header class="site-header">
-    <div class="inner">
-      <a class="site-name" href="/">Kiubon Kokko</a>
-      <nav aria-label="Main">
-        <ul>
-          <li><a href="/">Home</a></li>
-          <li><a href="/blog/">Blog</a></li>
-        </ul>
-      </nav>
-    </div>
-  </header>
   <main>
     <h1>Kiubon Kokko</h1>
-    <p>Welcome to my website. I write on my <a href="/blog/">blog</a>.</p>
-    <h2>Latest posts</h2>
-    {% for post in site.posts limit: 10 %}
-    <p>{% if post.display_date %}{{ post.display_date }}{% else %}{{ post.date | date: "%B %-d, %Y" }}{% endif %} — <a href="{{ post.url }}">{{ post.title }}</a></p>
-    {% endfor %}
-    <p><a href="/blog/">All posts</a></p>
+    <p><a href="/blog/">Blog</a></p>
   </main>
-  <footer>&copy; {{ site.time | date: "%Y" }} Kiubon Kokko</footer>
 </body>
 </html>
