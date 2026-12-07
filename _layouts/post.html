@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title }} | Kiubon Kokko</title>
+  <link rel="stylesheet" href="/style.css?v=plain1">
+</head>
+<body class="plain">
+  <header class="site-header">
+    <div class="inner">
+      <a class="site-name" href="/">Kiubon Kokko</a>
+      <nav aria-label="Main">
+        <ul>
+          <li><a href="/">Home</a></li>
+          <li><a href="/blog/">Blog</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <article>
+      <time datetime="{{ page.date | date_to_xmlschema }}">{% if page.display_date %}{{ page.display_date }}{% else %}{{ page.date | date: "%B %-d, %Y" }}{% endif %}</time>
+      <h1>{{ page.title }}</h1>
+      {{ content }}
+    </article>
+
+  </main>
+  <footer>&copy; {{ site.time | date: "%Y" }} Kiubon Kokko</footer>
+</body>
+</html>
