@@ -13,6 +13,6 @@ draft: false
 
 #127
 
-Try things out. Get that free subscription. Use that risk free guarantee. Just remember to cancel afterwords.
+Try things out. Get that free subscription. Use that risk free guarantee. Just remember to cancel afterwards.
 
 Kiubon.

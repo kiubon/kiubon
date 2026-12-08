@@ -1,10 +1,10 @@
 ---
 layout: post
-title: "Persistance"
+title: "Persistence"
 date: 2020-07-01 10:48:41 -0400
 display_date: "July 1, 2020"
 author: Kiubon Kokko
-slug: "persistance"
+slug: "persistence"
 draft: false
 ---
 7/1/20

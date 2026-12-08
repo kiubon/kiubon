@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "A modern and privileged self-flaggelation"
+title: "A modern and privileged self-flagellation"
 date: 2025-05-07 13:49:00 +0800
 display_date: "May 7, 2025"
 author: Kiubon Kokko
@@ -24,7 +24,7 @@ So I moved to Hong Kong, the other side of the world, lived for two years before
 
 So I relearn high school math, take a graduate school exam, and literally piss my pants while taking the test. I'm given a three year contract and $16,000 a year. It's alright, I groan, preparing myself for even smaller portions.
 
-I haven't even lived in Hong Kong for three years yet, and I'm signed up to live three years in white conversative Texas. I don't see myself living there after I graduate, so I'll whip myself to a different town, trying to find that ineffable something that I know deep down is found only in Ohio.
+I haven't even lived in Hong Kong for three years yet, and I'm signed up to live three years in white conservative Texas. I don't see myself living there after I graduate, so I'll whip myself to a different town, trying to find that ineffable something that I know deep down is found only in Ohio.
 
 And until I can fully accept that or fully reject it, I'll keep churning on this privileged self-flagellation journey, developing bruises and scars and showing people with a childish pride. "Guys look at all the pain I've subjected myself to! I'm so cool! Do you wanna be friends? I swear I won't leave after a couple years."
 

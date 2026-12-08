@@ -18,7 +18,7 @@ This hostel life won't last forever (or will it?!), and I'm excited for one last
 
 I look fondly back on literally all of the times I've stayed in a hostel.
 
-When I was the odd one out in a room full of Brazillians, who smelled like straight dog shit.
+When I was the odd one out in a room full of Brazilians, who smelled like straight dog shit.
 
 When I went to Park Retiro with probably the most interesting man I've ever met, from Norway.
 

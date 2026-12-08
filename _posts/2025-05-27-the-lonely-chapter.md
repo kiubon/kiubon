@@ -38,6 +38,6 @@ But then a cute girl comes along. Like really cute. Ah shoot, what do I do? I wa
 
 Maybe I can do both. We'll see.
 
-So is this the lonely chapter afterall?
+So is this the lonely chapter after all?
 
 (I wrote this post on may 5th, 2025, and didn't send it. Revisiting it on May 27th, I realized how much I sound like a pouty little boy. It's fascinating how much your plastic mood can influence how you view things. Cause right now I'm feeling great).

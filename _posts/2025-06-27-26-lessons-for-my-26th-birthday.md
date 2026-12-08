@@ -20,7 +20,7 @@ Why would you want to spend time in a place where your heart is not in? To boil 
 
 5. Watch tv less. Read more books. If you can't resist, then spoil the series for yourself by watching recap videos on YouTube. You get the same feelings in a 1/50th of the time.
 
-6. Help those less fortunate than yourself. Even if it's purley just to feel good about yourself, do it.
+6. Help those less fortunate than yourself. Even if it's purely just to feel good about yourself, do it.
 
 7. You will never regret saving money.
 

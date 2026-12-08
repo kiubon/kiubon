@@ -12,7 +12,7 @@ draft: false
 
 Do you know what’s crazy? I’ve flown across either the Pacific or Atlantic ocean 16 times. Of those 16 times, I only paid for the flight 3 times. Isn’t that crazy?!
 
-Let’s say each flight was around 1.5k. Thats 24k.
+Let’s say each flight was around 1.5k. That's 24k.
 
 Wow. Each flight was free from either school, work, or a really nice person.
 

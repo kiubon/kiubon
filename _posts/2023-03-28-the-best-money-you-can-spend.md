@@ -8,7 +8,7 @@ draft: false
 ---
 My host dad's flight to France got cancelled. He's supposed to fly this weekend to visit his dad, The dad is probably not doing the best health wise.
 
-There are lots of strikes in France, right now. Metros, planes, busses, trains, whatever. So they put him on the next flight.
+There are lots of strikes in France, right now. Metros, planes, buses, trains, whatever. So they put him on the next flight.
 
 It'll be frustrating to navigate everything. But it''ll be the best money he spends.
 
