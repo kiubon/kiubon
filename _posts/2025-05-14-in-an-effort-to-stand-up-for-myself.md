@@ -10,7 +10,7 @@ Though I fear this blog will start to become a glorified diary, there's a story 
 
 For as long as I can remember, I have not stood up for myself. Maybe it started when I was very young, in moments where another kid crossed a boundary and I froze instead of speaking up. I remember wanting to break free and not knowing what to say.
 
-Some years later, on a swim team, another kid crossed a line with me in the pool. I was livid. When I got to the wall, I could barely come up with the words to tell my coach what had happened. I'm not sure if anything came of it. We immediately began another set, so we weren't able to talk about it again. That feeling — of something wrong happening and me swallowing it — stayed with me.
+Some years later, on a swim team, another kid squeezed my balls in the pool. I was livid. When I got to the wall, I could barely come up with the words to tell my coach what had happened. I'm not sure if anything came of it. We immediately began another set, so we weren't able to talk about it again. That feeling — of something wrong happening and me swallowing it — stayed with me.
 
 More than a decade later, I come back from the bathroom, and some man is sitting in my seat at the cafe. My drink was at the table, with my receipt, and my bag was claiming my spot. I walk up to the table, and say, "Sorry about that", and pick up my stuff and find another inferior spot.
 
