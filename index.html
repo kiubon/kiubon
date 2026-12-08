@@ -25,11 +25,11 @@
     const hint = document.getElementById('hint');
     let W, H, particles = [];
     const HEART_COLORS = ['#e75480', '#d6336c', '#f06595', '#c2255c'];
-    const PUFF_COLORS = ['rgba(160,170,150,', 'rgba(140,155,140,', 'rgba(175,180,160,'];
+    const PUFF_COLORS = ['rgba(190,220,215,', 'rgba(200,225,235,', 'rgba(215,230,220,', 'rgba(225,235,240,'];
 
     function makeParticles() {
       particles = [];
-      const spacing = 36;
+      const spacing = 26;
       for (let y = spacing / 2; y < H; y += spacing) {
         for (let x = spacing / 2; x < W; x += spacing) {
           const heart = Math.random() < 0.55;
@@ -37,11 +37,11 @@
             x: x + (Math.random() - 0.5) * 14,
             y: y + (Math.random() - 0.5) * 14,
             heart,
-            size: heart ? 7 + Math.random() * 6 : 9 + Math.random() * 8,
+            size: heart ? 8 + Math.random() * 7 : 11 + Math.random() * 9,
             color: heart
               ? HEART_COLORS[Math.floor(Math.random() * HEART_COLORS.length)]
               : PUFF_COLORS[Math.floor(Math.random() * PUFF_COLORS.length)],
-            alpha: 0.85,
+            alpha: 0.95,
             phase: Math.random() * Math.PI * 2,
             vx: 0, vy: 0
           });
@@ -77,7 +77,7 @@
       ctx.globalAlpha = alpha;
       const blobs = [[0, 0, 0.55], [-0.45, 0.15, 0.38], [0.45, 0.15, 0.4], [0.1, -0.3, 0.36]];
       for (const [dx, dy, r] of blobs) {
-        ctx.fillStyle = color + '0.55)';
+        ctx.fillStyle = color + '0.75)';
         ctx.beginPath();
         ctx.arc(x + dx * s, y + dy * s, r * s, 0, Math.PI * 2);
         ctx.fill();
