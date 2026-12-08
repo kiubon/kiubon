@@ -44,3 +44,47 @@ content:
       - name: body
         label: Post
         type: rich-text
+  - name: about
+    label: About page
+    type: file
+    path: about.html
+    format: yaml-frontmatter
+    fields:
+      - name: layout
+        label: Layout
+        type: string
+        default: page
+        hidden: true
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: permalink
+        label: Permalink
+        type: string
+        hidden: true
+      - name: body
+        label: Page
+        type: rich-text
+  - name: work
+    label: Work page
+    type: file
+    path: work.html
+    format: yaml-frontmatter
+    fields:
+      - name: layout
+        label: Layout
+        type: string
+        default: page
+        hidden: true
+      - name: title
+        label: Title
+        type: string
+        required: true
+      - name: permalink
+        label: Permalink
+        type: string
+        hidden: true
+      - name: body
+        label: Page
+        type: rich-text
